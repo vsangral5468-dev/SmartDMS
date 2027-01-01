@@ -1,0 +1,209 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+!.env.test.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# OpenSearch - exclude entire local folder and its data
+/OpenSearch/
+/opensearch/
+/opensearch-data/
+/.opensearch/
+
+# Uploaded documents and runtime data
+backend/uploads/
+uploads/
+storage/
+data/
+logs/
+*.log
+
+# Database backups
+*.dump
+*.backup
+*.bak
+*.sql.gz
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# SmartDMS local data and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+
+# OpenSearch installation and data
+OpenSearch/
+opensearch/
+opensearch-*/
+opensearch-*.zip
+opensearch-data/
+.opensearch/
+
+# Large generated dumps and database backups
+full_code_dump.md
+smartdms_source_dump.txt
+*.dump
+*.backup
+*.sql.gz
+
+# Runtime files and user uploads
+uploads/
+storage/
+logs/
+*.log
+
+/Notes/
+/tools/
+/vault/
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Local document storage
+vault/
+
+# OpenSearch local installation and data
+opensearch-2.15.0/
+
+# Python generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+
+# ==========================================
+# SMARTDMS - LOCAL DATA AND DEVELOPMENT EXCLUSIONS
+# ==========================================
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+!.env.test.example
+*.pem
+*.key
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+.vite/
+
+# OpenSearch installation and local data
+/OpenSearch/
+/opensearch/
+/opensearch-*/
+/opensearch-data/
+/.opensearch/
+/opensearch-2.15.0/
+
+# Personal notes and excluded documentation
+/Notes/
+/notes/
+/docs/
+/tools/
+
+# Local document vault and uploaded documents
+/vault/
+/vault_test/
+/vault_clean/
+/uploads/
+/storage/
+/data/
+/logs/
+/indra_test_documents/
+
+# OCR testing and backup data
+/backup_indra_confidence/
+backend/indra_test/
+
+# Database backups and generated exports
+backend/backups/
+backupshema/
+*.dump
+*.backup
+*.bak
+*.sql.gz
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Duplicate archives and generated source dumps
+frontend/src.zip
+backend/app/smartdms app services.zip
+smartdms_source_dump_v2.txt
+full_code_dump.md
+
+
+# Local-only files and temporary development artifacts
+.vscode/
+docs/
+frontend/src/src/
+frontend/lint-reports/
+frontend/lint-errors.txt
+frontend/src/pages/Draftsbakup.tsx
+frontend/src/styles/layout.bkp.css
+backend/smartdms_cleanup_business_data.previous.py
+backend/app/dump_code.py
+frontend/fix_app_tsx.py
+frontend/fix_drafts_tsx.py
+
+# Personal notes and temporary text files
+backend/tasks and marking and auth and permission.txt
+frontend/src/pages/worktasks and darkmarking.txt
+
+# Internal audits and database maintenance utilities
+/approvals_audits/
+/backend/audit_index_reset.py
+/backend/audit_smartdms_clean_app.py
+/backend/audit_smartdms_cleanup_records.py
+/backend/reset_smartdms_test_clean_index.py
+/backend/smartdms_cleanup_business_data.py
+/backend/inspect_schema.py
+/backend/verify_isolated_database.py
